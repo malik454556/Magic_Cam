@@ -1,6 +1,6 @@
 # Magic Cam - Zygisk Virtual Camera Module
 
-A modern Android virtual camera module using the Zygisk framework for KernelSU/Magisk. This module provides system-level camera hooking with advanced detection bypass capabilities.
+A modern Android virtuall camera module using the Zygisk framework for KernelSU/Magisk. This module provides system-level camera hooking with advanced detection bypass capabilities.
 
 ## Features
 
